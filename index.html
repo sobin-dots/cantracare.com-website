@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantra Care | The Future of Care Management</title>
+    <meta name="description"
+        content="Cantra Care is a premium care home management platform designed to streamline operations and enhance resident care. Coming soon.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Cantra Care | Coming Soon">
+    <meta property="og:description"
+        content="The next generation of care home management. Streamlined, intuitive, and built for excellence.">
+    <meta property="og:image" content="assets/hero-bg.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <main class="container">
+        <header class="header">
+            <img src="assets/logo-primary.png" alt="Cantra Care Logo" class="logo">
+        </header>
+
+        <section class="content">
+            <div class="badge">Coming Soon</div>
+            <h1 class="title">The Future of <span class="highlight">Care Management</span> is Almost Here</h1>
+            <p class="description">
+                Cantra Care is an all-in-one platform designed to empower care providers, streamline daily operations,
+                and elevate the standard of adult social care. We're putting the finishing touches on something
+                extraordinary.
+            </p>
+
+            <!-- <form class="signup-form" id="signup-form">
+                <input type="email" placeholder="Enter your email for early access" required id="email-input">
+                <button type="submit" class="btn-primary">Notify Me</button>
+            </form> -->
+            <p class="form-feedback" id="form-feedback"></p>
+        </section>
+
+        <footer class="footer">
+            <div class="social-links">
+                <a href="#" class="social-icon">LinkedIn</a>
+                <a href="#" class="social-icon">Twitter</a>
+                <a href="#" class="social-icon">Instagram</a>
+            </div>
+            <p class="copyright">&copy; 2026 Cantra Care. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <script>
+        document.getElementById('signup-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const feedback = document.getElementById('form-feedback');
+            feedback.textContent = "Thank you! We'll be in touch soon.";
+            feedback.classList.add('visible');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
